@@ -18,7 +18,7 @@ IMPORTANT CUSTOMISATION
 - In js/script.js, replace WHATSAPP_NUMBER with the business WhatsApp number in international format, digits only. Example: 14155552671.
 - Change CURRENCY and the sample dishes/prices to match the real business.
 - Replace the placeholder address, phone number and opening hours.
-- The contact WhatsApp link in index.html also needs the correct number.
+- The contact WhatsApp link in index.html is also set to 2349060256867; update it to the client number before handover.
 
 WHAT WORKS
 - Mobile responsive layout
@@ -32,3 +32,5 @@ This is a front-end starter template. It does not include a database, payment pr
 The Google Fonts import needs internet access; system fallback fonts will be used offline.
 
 Before using this for a paying client, replace all sample content, test every link and button, and get the client's approval for the final content.
+
+Food photos are loaded from images.unsplash.com. An internet connection is required to display them. Replace the sample photos with images appropriate to the actual restaurant menu.
